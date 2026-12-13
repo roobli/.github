@@ -17,8 +17,8 @@ builds are not signed yet: macOS builds are not notarized and the Windows
 downloads are not code-signed.
 
 Downloads, guides, and where it is going:
-[roobli.github.io/Noto.docs](https://roobli.github.io/Noto.docs/), including
-the [direction](https://roobli.github.io/Noto.docs/direction/) it is built to.
+[noto.roobli.org](https://noto.roobli.org/), including
+the [direction](https://noto.roobli.org/direction/) it is built to.
 The site's source is [Noto.docs](https://github.com/roobli/Noto.docs); every
 page is checked to round-trip byte for byte through `@roobli/md`.
 

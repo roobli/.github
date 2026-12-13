@@ -22,7 +22,7 @@ step its Electron binary needs.
 
 ## Before you start
 
-- Read [Direction](https://roobli.github.io/Noto.docs/direction/) for what
+- Read [Direction](https://noto.roobli.org/direction/) for what
   Noto is and is not trying to be. A feature that serves writing and reading
   Markdown files is welcome; one from the list of things Noto will not build
   needs a conversation first, in an issue.
