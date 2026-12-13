@@ -80,15 +80,15 @@ posts.
 <!-- recent:start -->
 Essays and notes:
 
-- 2026-11-20 · [Shift+Enter gets lost between Kitty and tmux](https://www.roobli.org/notes/kitty-tmux-shift-enter)
-- 2026-11-20 · [Why OpenAI runs Spark](https://www.roobli.org/essays/why-openai-runs-spark)
-- 2026-11-08 · [pi-browser-harness](https://www.roobli.org/projects/pi-browser-harness)
-- 2026-11-05 · [vault](https://www.roobli.org/projects/vault)
-- 2026-10-24 · [Pin the key you will still hold next year](https://www.roobli.org/essays/certificate-pinning)
+- 2026-12-13 · [Fast inverse square root: 0x5f3759df is 168 away from the best constant](https://www.roobli.org/essays/fast-inverse-square-root)
+- 2026-12-13 · [Force-quitting a macOS terminal takes its launchd-adopted tmux server with it](https://www.roobli.org/notes/tmux-server-outlives-its-parent-not-its-app)
+- 2026-12-13 · [How Noto draws its ribbon icon, and the seeds that count a folder's notes](https://www.roobli.org/notes/noto-turning-ribbon)
+- 2026-12-13 · [tmux 3.6b dies when you scroll up on Apple silicon](https://www.roobli.org/notes/tmux-copy-mode-crash-on-apple-silicon)
+- 2026-12-13 · [Why a fast PC took 1.4 seconds to open a terminal](https://www.roobli.org/essays/slow-windows-terminal)
 
 Posts, short and dated ([timeline](https://www.roobli.org/posts/)):
 
+- 2026-12-13 · [Noto 0.2, ccli for 21 agents, and Refwarden](https://www.roobli.org/posts/2026-12-13-noto-0-2)
 - 2026-11-20 · [Three new projects, and Noto reaches 0.1](https://www.roobli.org/posts/2026-11-20-three-new-projects)
 - 2026-10-22 · [Ten projects, shown working](https://www.roobli.org/posts/2026-10-22-projects)
-- 2026-09-30 · [苹果的 container：一个容器一台虚拟机](https://www.roobli.org/posts/2026-09-30-apple-container)
 <!-- recent:end -->
