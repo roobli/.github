@@ -9,9 +9,12 @@ Markdown editor that edits the rendered document and writes the file back
 byte for byte. TypeScript, Electron, React, ProseMirror. License is
 AGPL-3.0-only.
 
-The current release is `v0.1.1` (19 November 2026), with builds for macOS,
-Windows and Linux. The builds are not signed yet: macOS builds are not
-notarized and the Windows installer is not code-signed.
+The current release is `v0.2.0` (12 December 2026): a disk image for macOS, a
+setup wizard or a portable zip for Windows, and an AppImage, a deb or an rpm
+for Linux. It brings a new icon, the turning ribbon, shortcuts you can move, a
+hand-drawn guide to every key behind `?`, and Changes at four scopes. The
+builds are not signed yet: macOS builds are not notarized and the Windows
+downloads are not code-signed.
 
 Downloads, guides, and where it is going:
 [roobli.github.io/Noto.docs](https://roobli.github.io/Noto.docs/), including
